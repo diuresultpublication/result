@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - DIU Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="https://daffodilvarsity.edu.bd/images/logo.svg" alt="DIU Logo">
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+            <li><a href="profile.html"><i class="fas fa-user-graduate"></i> Student Profile</a></li>
+            <li><a href="payment.html"><i class="fas fa-file-invoice-dollar"></i> Payment Ledger</a></li>
+            <li><a href="#"><i class="fas fa-tags"></i> Waiver</a></li>
+            <li><a href="#"><i class="fas fa-file-alt"></i> Registration/Exam Clearance</a></li>
+            <li><a href="#"><i class="fas fa-book"></i> Registered Course</a></li>
+            <li><a href="result.html" class="active"><i class="fas fa-poll"></i> Result</a></li>
+            <li><a href="routine.html"><i class="fas fa-clock"></i> Routine</a></li>
+            <li><a href="#"><i class="fas fa-chart-line"></i> Live Result</a></li>
+            <li><a href="#"><i class="fas fa-chalkboard-teacher"></i> Teaching Evaluation</a></li>
+            <li><a href="#"><i class="fas fa-graduation-cap"></i> Convocation Apply</a></li>
+            <li><a href="#"><i class="fas fa-bus"></i> Transport Card Apply</a></li>
+            <li><a href="#"><i class="fas fa-award"></i> Scholarship <i class="fas fa-chevron-right"></i></a></li>
+            <li><a href="#"><i class="fas fa-certificate"></i> Certificate & Transcript <i class="fas fa-chevron-right"></i></a></li>
+            <li><a href="#"><i class="fas fa-laptop-code"></i> Learning Resources <i class="fas fa-chevron-right"></i></a></li>
+        </ul>
+    </aside>
+
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="user-info">
+                <div class="name">Kabya Ghosh</div>
+                <div class="id">252-15-254</div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <h1 class="page-title">Academic Result</h1>
+
+            <div class="semester-select-card">
+                <label>Select Semester</label>
+                <div class="select-group">
+                    <select id="semester-select">
+                        <option value="261" selected>Spring 2026, 261</option>
+                        <option value="262">Summer 2026, 262</option>
+                        <option value="253">Fall 2025, 253</option>
+                        <option value="263">Spring 2027, 263</option>
+                        <option value="264">Summer 2027, 264</option>
+                    </select>
+                    <button type="button" id="search-btn">Search</button>
+                </div>
+            </div>
+
+            <div class="result-container">
+                <div class="result-main" id="result-content" style="display: none;">
+                    <h2 class="section-title"><i class="fas fa-user-graduate"></i> Student Information</h2>
+                    
+                    <div class="student-details">
+                        <span class="student-name-blue">Kabya Ghosh</span>
+                        <div class="detail-row"><i class="fas fa-laptop"></i> B.Sc. in Computer Science & Engineering</div>
+                        <div class="detail-row"><i class="fas fa-users"></i> Batch: 69</div>
+                        <div class="detail-row"><i class="fas fa-id-card"></i> Student ID: 02425205101254</div>
+                        <div class="detail-row"><i class="fas fa-id-badge"></i> Reg ID: 252-15-254</div>
+                        <div class="detail-row"><i class="fas fa-info-circle"></i> SGPA of Spring 2026, 261: 3.45</div>
+                    </div>
+
+                    <table class="result-table">
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Course Code</th>
+                                <th>Course Title</th>
+                                <th>Credit</th>
+                                <th>Grade</th>
+                                <th>Grade Point</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>MAT101</td>
+                                <td>Mathematics</td>
+                                <td>3.00</td>
+                                <td>A</td>
+                                <td>3.75</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>PHY101</td>
+                                <td>Physics-I</td>
+                                <td>3.00</td>
+                                <td>B</td>
+                                <td>3.00</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>CSE113</td>
+                                <td>Programming and Problem Solving</td>
+                                <td>3.00</td>
+                                <td>A-</td>
+                                <td>3.50</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>CSE114</td>
+                                <td>Programming and Problem Solving Lab</td>
+                                <td>1.50</td>
+                                <td>A+</td>
+                                <td>4.00</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>MAT102</td>
+                                <td>Calculus, Complex Variables and Linear Algebra</td>
+                                <td>3.00</td>
+                                <td>B+</td>
+                                <td>3.25</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>ENG102</td>
+                                <td>Writing and Comprehension</td>
+                                <td>3.00</td>
+                                <td>A-</td>
+                                <td>3.50</td>
+                            </tr>
+                            <tr class="total-row">
+                                <td colspan="3" class="text-right pr-4">Total Credit</td>
+                                <td>16.50</td>
+                                <td>SGPA</td>
+                                <td>3.45</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="teaching-eval-note">
+                        N.B. : If you see Teaching Evaluation Pending in any course. Please complete <a href="#">Teaching Evaluation</a>.
+                    </div>
+                </div>
+
+                <div class="result-main" id="result-253" style="display: none;">
+                    <h2 class="section-title"><i class="fas fa-user-graduate"></i> Student Information</h2>
+                    
+                    <div class="student-details">
+                        <span class="student-name-blue">Kabya Ghosh</span>
+                        <div class="detail-row"><i class="fas fa-laptop"></i> B.Sc. in Computer Science & Engineering</div>
+                        <div class="detail-row"><i class="fas fa-users"></i> Batch: 69</div>
+                        <div class="detail-row"><i class="fas fa-id-card"></i> Student ID: 02425205101254</div>
+                        <div class="detail-row"><i class="fas fa-id-badge"></i> Reg ID: 252-15-254</div>
+                        <div class="detail-row"><i class="fas fa-info-circle"></i> SGPA of Fall 2025, 253: 3.19</div>
+                    </div>
+
+                    <table class="result-table">
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Course Code</th>
+                                <th>Course Title</th>
+                                <th>Credit</th>
+                                <th>Grade</th>
+                                <th>Grade Point</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>ENG101</td>
+                                <td>Basic Functional English and English Spoken</td>
+                                <td>3.00</td>
+                                <td>B+</td>
+                                <td>3.25</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>CSE111</td>
+                                <td>Computer Fundamental</td>
+                                <td>3.00</td>
+                                <td>A</td>
+                                <td>3.75</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>MAT101</td>
+                                <td>Mathematics</td>
+                                <td>3.00</td>
+                                <td>B</td>
+                                <td>3.00</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>BIO101</td>
+                                <td>Introduction to Biology and Chemistry for Computation</td>
+                                <td>3.00</td>
+                                <td>B-</td>
+                                <td>2.75</td>
+                            </tr>
+                            <tr class="total-row">
+                                <td colspan="3" class="text-right pr-4">Total Credit</td>
+                                <td>12.00</td>
+                                <td>SGPA</td>
+                                <td>3.19</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="teaching-eval-note">
+                        N.B. : If you see Teaching Evaluation Pending in any course. Please complete <a href="#">Teaching Evaluation</a>.
+                    </div>
+                </div>
+
+                <div class="grading-system">
+                    <h2 class="section-title">UGC Uniform Grading System</h2>
+                    <table class="grading-table">
+                        <thead>
+                            <tr>
+                                <th>Marks<br>(%)</th>
+                                <th>Grade</th>
+                                <th>Grade<br>Point</th>
+                                <th>Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>80-100</td><td>A+</td><td>4.00</td><td>Outstanding</td></tr>
+                            <tr><td>75-79</td><td>A</td><td>3.75</td><td>Excellent</td></tr>
+                            <tr><td>70-74</td><td>A-</td><td>3.50</td><td>Very Good</td></tr>
+                            <tr><td>65-69</td><td>B+</td><td>3.25</td><td>Good</td></tr>
+                            <tr><td>60-64</td><td>B</td><td>3.00</td><td>Satisfactory</td></tr>
+                            <tr><td>55-59</td><td>B-</td><td>2.75</td><td>Above Average</td></tr>
+                            <tr><td>50-54</td><td>C+</td><td>2.50</td><td>Average</td></tr>
+                            <tr><td>45-49</td><td>C</td><td>2.25</td><td>Below Average</td></tr>
+                            <tr><td>40-44</td><td>D</td><td>2.00</td><td>Pass</td></tr>
+                            <tr><td>00-39</td><td>F</td><td>0.00</td><td>Fail</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="grading-footer">
+                        Effective from Summer Semester 2007
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        document.getElementById('search-btn').addEventListener('click', function() {
+            const semester = document.getElementById('semester-select').value;
+            const resultContent = document.getElementById('result-content');
+            const result253 = document.getElementById('result-253');
+            
+            resultContent.style.display = 'none';
+            result253.style.display = 'none';
+
+            if (semester === '261') {
+                resultContent.style.display = 'block';
+            } else if (semester === '253') {
+                result253.style.display = 'block';
+            } else {
+                alert('No results available for the selected semester.');
+            }
+        });
+    </script>
+</body>
+</html>
